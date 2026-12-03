@@ -36,6 +36,12 @@ importers:
         specifier: workspace:*
         version: link:../../packages/utils
 
+  advent-of-code/2026:
+    dependencies:
+      '@puzzles/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
   everybody-codes/2025:
     dependencies:
       '@puzzles/utils':
