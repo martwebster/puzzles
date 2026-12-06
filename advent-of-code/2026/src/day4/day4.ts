@@ -10,7 +10,6 @@ export const minIntructionSize = (line: string): number => {
           continue;
         }
         const chunkLetter = chunk[index];
-        // if chunkLetter is ? continue
         if (chunkLetter == "?") {
           continue;
         }
